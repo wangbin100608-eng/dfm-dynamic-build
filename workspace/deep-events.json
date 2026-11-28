@@ -1,0 +1,79 @@
+[
+  {
+    "tag": "DEEP",
+    "type": "start",
+    "ts": 1795792981058
+  },
+  {
+    "tag": "DEEP",
+    "type": "err",
+    "where": "CoreBridge",
+    "msg": "ReferenceError: 'java' is not defined"
+  },
+  {
+    "tag": "DEEP",
+    "type": "err",
+    "where": "maps",
+    "msg": "ReferenceError: 'java' is not defined"
+  },
+  {
+    "tag": "DEEP",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.MainActivity",
+    "method": "onCreate",
+    "ov": 0,
+    "sig": "function onCreate(android.os.Bundle): void"
+  },
+  {
+    "tag": "DEEP",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.MainActivity",
+    "method": "startScreenCapture",
+    "ov": 0,
+    "sig": "function startScreenCapture(): void"
+  },
+  {
+    "tag": "DEEP",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.MainActivity",
+    "method": "initProcessor",
+    "ov": 0,
+    "sig": "function initProcessor(): void"
+  },
+  {
+    "tag": "DEEP",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.vision.IconMatcher",
+    "method": "match",
+    "ov": 0,
+    "sig": "function match(android.graphics.Bitmap, float): com.deltainventory.app.vision.IconMatcher$Match"
+  },
+  {
+    "tag": "DEEP",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.vision.IconScanEngine",
+    "method": "scan",
+    "ov": 0,
+    "sig": "function scan(android.graphics.Bitmap, int, int, [F, float, kotlin.coroutines.Continuation): java.lang.Object"
+  },
+  {
+    "tag": "DEEP",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.vision.GridOcr",
+    "method": "recognize",
+    "ov": 0,
+    "sig": "function recognize(android.graphics.Bitmap, kotlin.coroutines.Continuation): java.lang.Object"
+  },
+  {
+    "tag": "DEEP",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.domain.CoreBridge",
+    "method": "optimize",
+    "ov": 0,
+    "sig": "function optimize(int, int, java.util.List, kotlin.coroutines.Continuation): java.lang.Object"
+  },
+  {
+    "tag": "DEEP",
+    "type": "done"
+  }
+]

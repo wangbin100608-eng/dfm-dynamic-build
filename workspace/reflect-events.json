@@ -1,0 +1,147 @@
+[
+  {
+    "tag": "CB",
+    "type": "method",
+    "name": "access$getLoaded$p",
+    "ret": "boolean",
+    "params": []
+  },
+  {
+    "tag": "CB",
+    "type": "method",
+    "name": "access$hamming",
+    "ret": "int",
+    "params": [
+      "class com.deltainventory.app.domain.CoreBridge",
+      "long",
+      "long"
+    ]
+  },
+  {
+    "tag": "CB",
+    "type": "method",
+    "name": "access$maxRectsKotlin",
+    "ret": "class com.deltainventory.app.domain.CoreBridge$PackResult",
+    "params": [
+      "class com.deltainventory.app.domain.CoreBridge",
+      "int",
+      "int",
+      "interface java.util.List"
+    ]
+  },
+  {
+    "tag": "CB",
+    "type": "method",
+    "name": "hamming",
+    "ret": "int",
+    "params": [
+      "long",
+      "long"
+    ]
+  },
+  {
+    "tag": "CB",
+    "type": "method",
+    "name": "maxRectsKotlin",
+    "ret": "class com.deltainventory.app.domain.CoreBridge$PackResult",
+    "params": [
+      "int",
+      "int",
+      "interface java.util.List"
+    ]
+  },
+  {
+    "tag": "CB",
+    "type": "method",
+    "name": "nativeOptimize",
+    "ret": "class java.lang.String",
+    "params": [
+      "int",
+      "int",
+      "class java.lang.String"
+    ]
+  },
+  {
+    "tag": "CB",
+    "type": "method",
+    "name": "nativeVersion",
+    "ret": "class java.lang.String",
+    "params": []
+  },
+  {
+    "tag": "CB",
+    "type": "method",
+    "name": "optimize",
+    "ret": "class java.lang.Object",
+    "params": [
+      "int",
+      "int",
+      "interface java.util.List",
+      "interface kotlin.coroutines.Continuation"
+    ]
+  },
+  {
+    "tag": "CB",
+    "type": "field",
+    "name": "$stable",
+    "ftype": "int"
+  },
+  {
+    "tag": "CB",
+    "type": "field",
+    "name": "INSTANCE",
+    "ftype": "class com.deltainventory.app.domain.CoreBridge"
+  },
+  {
+    "tag": "CB",
+    "type": "field",
+    "name": "TAG",
+    "ftype": "class java.lang.String"
+  },
+  {
+    "tag": "CB",
+    "type": "field",
+    "name": "loaded",
+    "ftype": "boolean"
+  },
+  {
+    "tag": "IM",
+    "type": "field",
+    "name": "features",
+    "ftype": "interface java.util.List"
+  },
+  {
+    "tag": "IM",
+    "type": "field",
+    "name": "maxHashDist",
+    "ftype": "int"
+  },
+  {
+    "tag": "IM",
+    "type": "field",
+    "name": "$stable",
+    "ftype": "int"
+  },
+  {
+    "tag": "IM",
+    "type": "field",
+    "name": "Companion",
+    "ftype": "class com.deltainventory.app.vision.IconMatcher$Companion"
+  },
+  {
+    "tag": "IM",
+    "type": "field",
+    "name": "MAX_HASH_DIST",
+    "ftype": "int"
+  },
+  {
+    "tag": "IM",
+    "type": "field",
+    "name": "instance",
+    "ftype": "class com.deltainventory.app.vision.IconMatcher"
+  },
+  {
+    "tag": "STATE",
+    "type": "done"
+  }
+]

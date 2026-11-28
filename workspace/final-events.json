@@ -1,0 +1,20 @@
+[
+  {
+    "tag": "FINAL",
+    "type": "loaded",
+    "value": "false"
+  },
+  {
+    "tag": "FINAL",
+    "type": "err",
+    "msg": "Error: getDeclaredMethod(): argument types do not match any of:\n\t.overload('java.lang.String', '[Ljava.lang.Class;')"
+  },
+  {
+    "tag": "LOG",
+    "line": "--------- beginning of main"
+  },
+  {
+    "tag": "LOG",
+    "line": "11-27 15:23:01.074  8114  8161 W CoreBridge: native unavailable, using Kotlin fallback: dlopen failed: library \"libdi_core.so\" not found"
+  }
+]

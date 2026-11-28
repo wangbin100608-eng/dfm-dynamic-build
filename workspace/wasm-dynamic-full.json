@@ -1,0 +1,441 @@
+{
+  "file": "/root/工作区/df-browse-decompiled/playable/assets/BBjP65vW.wasm",
+  "bytes": 3523594,
+  "exports": [
+    "memory",
+    "canEquipAccessory",
+    "clear_cached_state",
+    "core_data_version",
+    "derivePlayerSlots",
+    "detectExtraOccupyConflicts",
+    "dispatch_action",
+    "get_conservation_violations",
+    "get_debug_state",
+    "get_last_panic",
+    "hasCompatibleAccessorySlot",
+    "migrateSlotIds",
+    "partTraits",
+    "planAmmoLoad",
+    "reloadDurationMs",
+    "resolve_drop_target_cached",
+    "set_state",
+    "sync_state",
+    "tick_channel",
+    "tick_search",
+    "validate_move_auto_rotate_cached",
+    "validate_move_cached",
+    "wasm_active_price_version",
+    "wasm_bundled_price_version",
+    "wasm_calculate_consumption_from_records",
+    "wasm_calculate_earnings_from_records",
+    "wasm_calculate_item_price",
+    "wasm_calculate_item_unit_price",
+    "wasm_calculate_scene_difficulty",
+    "wasm_calculate_session_consumption",
+    "wasm_calculate_session_earnings",
+    "wasm_calculate_session_haf_earnings",
+    "wasm_can_weapon_accept_accessory",
+    "wasm_can_weapon_accept_ammo",
+    "wasm_count_carried_items",
+    "wasm_count_scene_items",
+    "wasm_create_placed_item",
+    "wasm_deserialize_game_state",
+    "wasm_encode_price_book",
+    "wasm_find_weapon_item",
+    "wasm_get_all_items",
+    "wasm_get_compatible_weapon_ids",
+    "wasm_get_container_usage",
+    "wasm_get_effective_dimensions",
+    "wasm_get_game_mode",
+    "wasm_get_game_modes",
+    "wasm_get_gear_slot_label",
+    "wasm_get_item",
+    "wasm_get_item_actions",
+    "wasm_get_items_by_class",
+    "wasm_get_loaded_ammo_count",
+    "wasm_get_loot_audio",
+    "wasm_get_melee_weapons",
+    "wasm_get_pocket_filled_count",
+    "wasm_get_safe_box_sizes",
+    "wasm_get_use_audio",
+    "wasm_get_weapon_ammo_capacity",
+    "wasm_has_price_version",
+    "wasm_initialize_game",
+    "wasm_initialize_game_from_mode",
+    "wasm_initialize_sandbox",
+    "wasm_is_ammo_compatible_with_weapon",
+    "wasm_is_item_compatible_with_gear_slot",
+    "wasm_is_stackable",
+    "wasm_load_price_book",
+    "wasm_module_init",
+    "wasm_prepare_enemy_for_search",
+    "wasm_recalculate_records",
+    "wasm_reset_session_consumption_tracking",
+    "wasm_serialize_game_state",
+    "wasm_set_debug_log",
+    "wasm_use_price_version",
+    "wasm_validate_and_calculate",
+    "wasm_validate_move",
+    "wasm_validate_record",
+    "wasm_validate_special_modes",
+    "weaponAmmoCapacity",
+    "weaponPanelStats",
+    "dataModes",
+    "dataVersion",
+    "gunsmithAmmo",
+    "gunsmithAssemble",
+    "gunsmithBdArmory",
+    "gunsmithBdBudget",
+    "gunsmithBdPrice",
+    "gunsmithCalc",
+    "gunsmithMounted",
+    "gunsmithPartTraits",
+    "gunsmithPartTunes",
+    "gunsmithWeapons",
+    "i18nLoad",
+    "i18nLocales",
+    "warmup",
+    "__wbindgen_malloc",
+    "__wbindgen_realloc",
+    "__wbindgen_exn_store",
+    "__externref_table_alloc",
+    "__wbindgen_externrefs",
+    "__wbindgen_free",
+    "__externref_table_dealloc",
+    "__wbindgen_start"
+  ],
+  "imports": [
+    "./deltaforce_repack_sim_core_bg.js:__wbg_log_b3c41c49b5595158",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_error_6a2b5d29c6f72726",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_performance_3fcf6e32a7e1ed0a",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_now_e7c6795a7f81e10f",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_crypto_38df2bab126b63dc",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_process_44c7a14e11e9f69e",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_versions_276b2795b1c6a219",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_node_84ea875411254db1",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_require_b4edbdcf3e2a1ef0",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_msCrypto_bd5a034af96bcba6",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_randomFillSync_6c25eac9869eb53c",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_getRandomValues_c44a50d8cfdaebeb",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_call_2d781c1f4d5c0ef8",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_instanceof_Map_f194b366846aca0c",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_get_unchecked_329cfe50afab7352",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_set_282384002438957f",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_length_b3416cf66a5452c8",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_set_bf7251625df30a02",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_next_11b99ee6237339e3",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_done_08ce71ee07e3bd17",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_value_21fc78aab0322612",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_get_a8ee5c45dabc1b3b",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_get_with_ref_key_6412cf3094599694",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_set_6be42768c690e380",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_String_8564e559799eccda",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_new_49d5571bd3f0c4d4",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_new_a70fbab9066b301f",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_new_ab79df5bd7c26067",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_new_5f486cdf45a04d78",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_length_ea16607d7b61445b",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_new_with_length_825018a1616e9e55",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_prototypesetcall_d62e5099504357e6",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_subarray_a068d24e39478a8a",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_call_e133b57c9155d22c",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_instanceof_Uint8Array_740438561a5b956d",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_instanceof_ArrayBuffer_101e2bf31071a9f6",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_now_16f0c993d5dd6c27",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_isArray_33b91feb269ff46e",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_isSafeInteger_ecd6a7f9c3e053cd",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_entries_e8a20ff8c9757101",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_iterator_d8f549ec8fb061b1",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_static_accessor_GLOBAL_THIS_ad356e0db91c7913",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_static_accessor_SELF_f207c857566db248",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_static_accessor_GLOBAL_8adb955bd33fac2f",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_static_accessor_WINDOW_bb9f1ba69d61b386",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_next_e01a967809d1aa68",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_get_326e41e095fb2575",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_random_5bb86cae65a45bf6",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_number_get_34bb9d9dcfa21373",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_in_41dbb8413020e076",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_throw_6ddd609b62940d55",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_jsval_eq_ee31bfad3e536463",
+    "./deltaforce_repack_sim_core_bg.js:__wbg_Error_83742b46f01ce22d",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_is_bigint_e2141d4f045b7eda",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_is_object_781bc9f159099513",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_is_string_7ef6b97b02428fae",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_string_get_395e606bd0ee4427",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_boolean_get_c0f3f60bac5a78d1",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_is_function_3c846841762788c1",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_is_undefined_52709e72fb9f179c",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_jsval_loose_eq_5bcc3bed3c69e72b",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_bigint_get_as_i64_447a76b5c6ef7bda",
+    "./deltaforce_repack_sim_core_bg.js:__wbg___wbindgen_debug_string_5398f5bb970e0daa",
+    "./deltaforce_repack_sim_core_bg.js:__wbindgen_init_externref_table",
+    "./deltaforce_repack_sim_core_bg.js:__wbindgen_cast_0000000000000001",
+    "./deltaforce_repack_sim_core_bg.js:__wbindgen_cast_0000000000000002",
+    "./deltaforce_repack_sim_core_bg.js:__wbindgen_cast_0000000000000003",
+    "./deltaforce_repack_sim_core_bg.js:__wbindgen_cast_0000000000000004",
+    "./deltaforce_repack_sim_core_bg.js:__wbindgen_cast_0000000000000005"
+  ],
+  "data": {
+    "core_data_version": "20261104-204943",
+    "dataVersion": "20261104-204943",
+    "dataModes": "",
+    "i18nLocales": "",
+    "game_modes": "[{\"id\":\"standard\",\"name\":\"标准模式\",\"description\":\"空装备出击，1名敌人 + 地面物品\",\"equippedGear\":[],\"containerItems\":[],\"lootSources\":[{\"type\":\"ground\",\"itemCount\":{\"type\":\"range\",\"min\":20,\"max\":25}},{\"type\":\"enemy\",\"name\":\"敌人士兵\",\"itemCount\":{\"type\":\"range\",\"min\":5,\"max\":10},\"reward\":{\"type\":\"range\",\"min\":500,\"max\":3000}}],\"safeBox\":{\"initialSize\":{\"type\":\"fixed\",\"value\":\"2x2\"},\"canChangeDuringGame\":false}},{\"id\":\"geared\",\"name\":\"满装模式\",\"description\":\"全副武装出击，2名敌人 + 地面物品\",\"equippedGear\":[{\"slot\":\"helmet\",\"item\":{\"type\":\"random\",\"options\":[11010006002,11010006003,11010006004,11010006007,11010005001,11010005002,11010005003,11010005004,11010005009,11010005010,11010005011,11010004001,11010004002,11010004003,11010004004,11010003001,11010003002,11010003003,11010003004,11010002001,11010002002,11010002003,11010002004,11010001001,11010001002,11010001003,11010001004]}},{\"slot\":\"armor\",\"item\":{\"type\":\"random\",\"options\":[11050006001,11050006002,11050006003,11050006004,11050005001,11050005002,11050005003,11050005004,11050005007,11050004001,11050004002,11050004003,11050004004,11050004007,11050003001,11050003002,11050003003,11050003004,11050002001,11050002002,11050002003,11050002004,11050001001,11050001002,11050001003,11050001004]}},{\"slot\":\"chestRig\",\"item\":{\"type\":\"random\",\"options\":[11070005001,11070005003,11070005004,11070004001,11070004002,11070004003,11070004004,11070003001,11070003002,11070003003,11070003004,11070002001,11070002002,11070002003,11070002004,11070001001,11070001002,11070001003,11070001004]}},{\"slot\":\"bag\",\"item\":{\"type\":\"random\",\"options\":[11080006002,11080006003,11080006004,11080005001,11080005002,11080005003,11080005004,11080004005,11080004001,11080004002,11080004003,11080004004,11080003001,11080003002,11080003003,11080003004,11080003005,11080002001,11080002002,11080002003,11080002004,11080001001,11080001002,11080001003,11080001004,11080001005]}},{\"slot\":\"primaryWeapon1\",\"item\":{\"type\":\"random\",\"options\":[18010000001,18010000006,18010000008,18010000010,18010000012,18010000013,18010000014,18010000015,18010000016,18010000017,18010000018,18010000021,18010000023,18010000024,18010000031,18010000037,18010000038,18010000040,18010000042,18010000043,18010000044,18010000045,18010000049,18010000051,18010000052]}}],\"containerItems\":[],\"lootSources\":[{\"type\":\"ground\",\"itemCount\":{\"type\":\"range\",\"min\":15,\"max\":20}},{\"type\":\"enemy\",\"name\":\"敌人士兵 A\",\"itemCount\":{\"type\":\"range\",\"min\":5,\"max\":10},\"reward\":{\"type\":\"range\",\"min\":1000,\"max\":5000}},{\"type\":\"enemy\",\"name\":\"敌人士兵 B\",\"itemCount\":{\"type\":\"range\",\"min\":5,\"max\":10},\"reward\":{\"type\":\"range\",\"min\":1000,\"max\":5000}}],\"safeBox\":{\"initialSize\":{\"type\":\"fixed\",\"value\":\"3x3\"},\"canChangeDuringGame\":false},\"weaponAccessories\":[{\"weaponSlot\":\"primaryWeapon1\",\"accessories\":[{\"type\":\"random\",\"options\":[13110000066,13110000067,13110000068,13110000051,13110000052,13110000056,13110000057,13110000069,13110000070,13110000072,13110000073,13110000076,13110000077,13110000078,13110000079,13110000082,13110000088,13110000091,13110000092,13110000093,13110000095,13110000098,13110000099,13110000102,13110000043,13110000044,13110000049,13110000053,13110000061,13110000062,13110000063,13110000064,13110000087,13110000089,13110000090,13110000040,13110000042,13110000046,13110000065,13110000081,13110000085,13110000096,13110000104,13110000105]},{\"type\":\"random\",\"options\":[13130000159,13130000160,13130000164,13130000165,13130000166,13130000167,13130000168,13130000169,13130000172,13130000173,13130000176,13130000177,13130000180,13130000181,13130000182,13130000183,13130000186,13130000187,13130000188,13130000189,13130000190,13130000196,13130000202,13130000208,13130000209,13130000211,13130000216,13130000224,13130000227,13130000229,13130000157,13130000158,13130000175,13130000201,13130000155,13130000174,13130000178,13130000184,13130000192,13130000193,13130000195,13130000235]}]}]},{\"id\":\"loot_heavy\",\"name\":\"战利品模式\",\"description\":\"丰富掉落，3名敌人 + 大量地面物品\",\"equippedGear\":[],\"containerItems\":[],\"lootSources\":[{\"type\":\"ground\",\"itemCount\":{\"type\":\"range\",\"min\":30,\"max\":40}},{\"type\":\"enemy\",\"name\":\"敌人 1\",\"itemCount\":{\"type\":\"range\",\"min\":8,\"max\":12},\"reward\":{\"type\":\"range\",\"min\":2000,\"max\":5000}},{\"type\":\"enemy\",\"name\":\"敌人 2\",\"itemCount\":{\"type\":\"range\",\"min\":8,\"max\":12},\"reward\":{\"type\":\"range\",\"min\":2000,\"max\":5000}},{\"type\":\"enemy\",\"name\":\"敌人 3\",\"itemCount\":{\"type\":\"range\",\"min\":8,\"max\":12},\"reward\":{\"type\":\"range\",\"min\":2000,\"max\":5000}}],\"safeBox\":{\"initialSize\":{\"type\":\"fixed\",\"value\":\"1x2\"},\"canChangeDuringGame\":false}},{\"id\":\"preset_loadout\",\"name\":\"预设装备模式\",\"description\":\"指定装备与物品位置，展示精确放置能力\",\"equippedGear\":[{\"slot\":\"helmet\",\"item\":{\"type\":\"fixed\",\"value\":11010006002}},{\"slot\":\"armor\",\"item\":{\"type\":\"fixed\",\"value\":11050006001}},{\"slot\":\"chestRig\",\"item\":{\"type\":\"fixed\",\"value\":11070005004}},{\"slot\":\"bag\",\"item\":{\"type\":\"fixed\",\"value\":11080006002}},{\"slot\":\"primaryWeapon1\",\"item\":{\"type\":\"random\",\"options\":[18010000001,18010000006,18010000008,18010000010,18010000012,18010000013,18010000014,18010000015,18010000016,18010000017,18010000018,18010000021,18010000023,18010000024,18010000031,18010000037,18010000038,18010000040,18010000042,18010000043,18010000044,18010000045,18010000049,18010000051,18010000052]}}],\"containerItems\":[{\"item\":{\"type\":\"fixed\",\"value\":37100300001},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":0,\"position\":{\"x\":0,\"y\":0}}},{\"item\":{\"type\":\"fixed\",\"value\":37100300001},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":0,\"position\":{\"x\":1,\"y\":0}}},{\"item\":{\"type\":\"fixed\",\"value\":14060000003},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":2,\"position\":{\"x\":0,\"y\":0}}},{\"item\":{\"type\":\"fixed\",\"value\":14020000006},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":3,\"position\":{\"x\":0,\"y\":0}}},{\"item\":{\"type\":\"fixed\",\"value\":37100200001},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":4,\"position\":{\"x\":0,\"y\":0}}},{\"item\":{\"type\":\"fixed\",\"value\":37100200001},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":4,\"position\":{\"x\":0,\"y\":1}}},{\"item\":{\"type\":\"fixed\",\"value\":37100200001},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":4,\"position\":{\"x\":0,\"y\":2}}},{\"item\":{\"type\":\"fixed\",\"value\":15050100008},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":5,\"position\":{\"x\":0,\"y\":0}}},{\"item\":{\"type\":\"fixed\",\"value\":37100100001},\"placement\":{\"container\":\"chestRig\",\"gridIndex\":5,\"position\":{\"x\":0,\"y\":1}}},{\"item\":{\"type\":\"fixed\",\"value\":37100300001},\"placement\":{\"container\":\"bag\",\"gridIndex\":0,\"position\":{\"x\":0,\"y\":0}}},{\"item\":{\"type\":\"fixed\",\"value\":37100300001},\"placement\":{\"container\":\"bag\",\"gridIndex\":0,\"position\":{\"x\":0,\"y\":1}}},{\"item\":{\"type\":\"fixed\",\"value\":37100100001}},{\"item\":{\"type\":\"fixed\",\"value\":37100100001}},{\"item\":{\"type\":\"random\",\"options\":[15050100008,15050100019,15050200001,15050200004,15050200005,15050300001,15050300013,15050400001,15050400002,15050400005,15050400006,15050400013,15050500002,15050500004,15050500013,15050100013,15050100014,15050100016,15050200002,15050200003,15050300005,15050300008,15050300011,15050300014,15050300015,15050300019,15050300020,15050300032,15050400003,15050400004,15050400011,15050400014,15050400015,15050400016,15050400017,15050400018,15050500001,15050500005,15050500010,15050500012,15050100001,15050100003,15050100004,15050100006,15050100007,15050100022,15050200006,15050200007,15050200008,15050200009,15050200010,15050200011,15050200012,15050300017,15050300025,15050300026,15050400007,15050400008,15050400009,15050400010,15050400012,15050500003,15050500006,15050500007,15050500008,15050500009,15050500011,15050100009,15050100011,15050300021,15050300029,15050300031,15050300033,15050600001,15050600002,15050600003,15050600004,15050600005,15050600006,15050600007]}}],\"lootSources\":[{\"type\":\"ground\",\"itemCount\":{\"type\":\"range\",\"min\":10,\"max\":15}},{\"type\":\"enemy\",\"name\":\"敌人精英\",\"itemCount\":{\"type\":\"range\",\"min\":8,\"max\":12},\"reward\":{\"type\":\"range\",\"min\":3000,\"max\":5000}}],\"safeBox\":{\"initialSize\":{\"type\":\"fixed\",\"value\":\"2x2\"},\"canChangeDuringGame\":false}}]",
+    "safe_box_sizes": "[\"1x2\",\"2x2\",\"2x3\",\"3x3\"]",
+    "melee_weapons": "[{\"objectID\":18100000002,\"objectName\":\"战术匕首\",\"pic\":\"/playerhub/60004/object/18100000002.png\"},{\"objectID\":18100000008,\"objectName\":\"赤枭\",\"pic\":\"/playerhub/60004/object/28101250003.png\"},{\"objectID\":18100000009,\"objectName\":\"黑鹰\",\"pic\":\"/playerhub/60004/object/28101250009.png\"},{\"objectID\":18100000010,\"objectName\":\"怜悯\",\"pic\":\"/playerhub/60004/object/28101250010.png\"},{\"objectID\":18100000012,\"objectName\":\"影锋\",\"pic\":\"/playerhub/60004/object/28101250012.png\"},{\"objectID\":18100000014,\"objectName\":\"黑海\",\"pic\":\"/playerhub/60004/object/28101250014.png\"},{\"objectID\":18100000015,\"objectName\":\"北极星\",\"pic\":\"/playerhub/60004/object/28101250015.png\"},{\"objectID\":18100000017,\"objectName\":\"电锯惊魂\",\"pic\":\"/playerhub/60004/object/28101250017.png\"},{\"objectID\":18100000019,\"objectName\":\"龙牙\",\"pic\":\"/playerhub/60004/object/28101250019.png\"},{\"objectID\":18100000020,\"objectName\":\"信条\",\"pic\":\"/playerhub/60004/object/28101250020.png\"},{\"objectID\":18100000021,\"objectName\":\"处刑者[一阶]\",\"pic\":\"/playerhub/60004/object/28101250021.png\"},{\"objectID\":18100000022,\"objectName\":\"处刑者[二阶]\",\"pic\":\"/playerhub/60004/object/28101250022.png\"},{\"objectID\":18100000023,\"objectName\":\"处刑者[三阶]\",\"pic\":\"/playerhub/60004/object/28101250023.png\"},{\"objectID\":18100000024,\"objectName\":\"处刑者[四阶]\",\"pic\":\"/playerhub/60004/object/28101250024.png\"},{\"objectID\":18100000025,\"objectName\":\"暗星\",\"pic\":\"/playerhub/60004/object/28101250025.png\"},{\"objectID\":18100000026,\"objectName\":\"坠星者\",\"pic\":\"/playerhub/60004/object/28101250026.png\"},{\"objectID\":18100000027,\"objectName\":\"挽歌\",\"pic\":\"/playerhub/60004/object/28101250027.png\"},{\"objectID\":18100000029,\"objectName\":\"重塑\",\"pic\":\"/playerhub/60004/object/28101250029.png\"}]",
+    "bundled_price_version": 1,
+    "active_price_version": 1,
+    "all_items": {
+      "count": 1663,
+      "jsonBytes": 896788,
+      "byClass": {
+        "protect": 98,
+        "gun": 69,
+        "ammo": 119,
+        "props": 795,
+        "acc": 582
+      },
+      "sample": [
+        {
+          "objectID": 11050006001,
+          "objectName": "金刚防弹衣",
+          "shortName": "金刚防弹衣",
+          "shortNameSec": "阿萨拉",
+          "length": 4,
+          "width": 4,
+          "grade": 6,
+          "weight": "13.68",
+          "primaryClass": "protect",
+          "secondClass": "armor",
+          "secondClassCN": "护甲",
+          "desc": "阿萨拉部队最强的护甲，符合6级防弹标准，也会严重影响穿戴者的移动速度和武器操控性。",
+          "pic": "/playerhub/60004/object/11050006001.png",
+          "prePic": "/playerhub/60004/object/p_11050006001.png",
+          "protectDetail": {
+            "durability": 140,
+            "durabilityCurve": [
+              {
+                "percent": 1,
+                "total": 0
+              },
+              {
+                "percent": 0.85,
+                "total": 119
+              },
+              {
+                "percent": 0.6625061,
+                "total": 211.75085
+              },
+              {
+                "percent": 0.44466737,
+                "total": 274.00427
+              },
+              {
+                "percent": 0.22146003,
+                "total": 305.0087
+              },
+              {
+                "percent": 0.043250117,
+                "total": 311.06372
+              },
+              {
+                "percent": 0,
+                "total": 312
+              }
+            ],
+            "repairEfficiency": "中",
+            "aimSpeed": {
+              "batteryColor": "red",
+              "batteryValue": 3,
+              "percent": -8
+            },
+            "repairPricePerDurability": 933,
+            "durableLoss": "高",
+            "baseRepairPrice": 933,
+            "moveSpeed": {
+              "batteryColor": "red",
+              "batteryValue": 2,
+              "percent": -7
+            },
+            "protectArea": "胸部,腹部,肩部",
+            "protectLevel": 6
+          },
+          "marketPrice": 950327,
+          "displayValue": 965758,
+          "mp1": 1,
+          "mp2": 0.5,
+          "safebox": null,
+          "audioId": 3,
+          "auctionable": false
+        },
+        {
+          "objectID": 11050006002,
+          "objectName": "HA-2重型防弹衣",
+          "shortName": "HA-2重型防弹衣",
+          "shortNameSec": "哈夫克",
+          "length": 4,
+          "width": 4,
+          "grade": 6,
+          "weight": "6.86",
+          "primaryClass": "protect",
+          "secondClass": "armor",
+          "secondClassCN": "护甲",
+          "desc": "基于Hvk-2重型防弹衣的迭代版本，符合6级防弹标准，会严重影响穿戴者的移动速度和武器操控性。",
+          "pic": "/playerhub/60004/object/11050006002.png",
+          "prePic": "/playerhub/60004/object/p_11050006002.png",
+          "protectDetail": {
+            "durability": 115,
+            "durabilityCurve": [
+              {
+                "percent": 1,
+                "total": 0
+              },
+              {
+                "percent": 0.89,
+                "total": 102.35
+              },
+              {
+                "percent": 0.7470571,
+                "total": 188.26157
+              },
+              {
+                "percent": 0.57026887,
+                "total": 253.84248
+              },
+              {
+                "percent": 0.36843914,
+                "total": 296.21298
+              },
+              {
+                "percent": 0.168143,
+                "total": 315.54944
+              },
+              {
+                "percent": 0.01945058,
+                "total": 317.78625
+              },
+              {
+                "percent": 0,
+                "total": 319
+              }
+            ],
+            "repairPricePerDurability": 973,
+            "protectArea": "胸部,腹部,肩部",
+            "durableLoss": "中",
+            "aimSpeed": {
+              "batteryColor": "red",
+              "batteryValue": 1,
+              "percent": -1
+            },
+            "moveSpeed": {
+              "batteryColor": "red",
+              "batteryValue": 1,
+              "percent": -3
+            },
+            "protectLevel": 6,
+            "baseRepairPrice": 973,
+            "repairEfficiency": "中"
+          },
+          "marketPrice": 2923636,
+          "displayValue": 2522692,
+          "mp1": 1,
+          "mp2": 0.5,
+          "safebox": null,
+          "audioId": 3
+        },
+        {
+          "objectID": 11050006003,
+          "objectName": "特里克MAS2.0装甲",
+          "shortName": "特里克MAS2.0装甲",
+          "shortNameSec": "三角洲",
+          "length": 4,
+          "width": 4,
+          "grade": 6,
+          "weight": "9.39",
+          "primaryClass": "protect",
+          "secondClass": "armor",
+          "secondClassCN": "护甲",
+          "desc": "三角洲小队基于上身全防护需求研发的特里克战术模块化护甲系统，MAS2.0型拥有强大的防护能力，符合6级防弹标准，但同样会影响穿戴者的移动速度和武器操控性。",
+          "pic": "/playerhub/60004/object/11050006003.png",
+          "prePic": "/playerhub/60004/object/p_11050006003.png",
+          "protectDetail": {
+            "durability": 125,
+            "durabilityCurve": [
+              {
+                "percent": 1,
+                "total": 0
+              },
+              {
+                "percent": 0.94,
+                "total": 117.5
+              },
+              {
+                "percent": 0.85834,
+                "total": 224.79253
+              },
+              {
+                "percent": 0.749897,
+                "total": 318.52966
+              },
+              {
+                "percent": 0.61116725,
+                "total": 394.92557
+              },
+              {
+                "percent": 0.44380528,
+                "total": 450.4012
+              },
+              {
+                "percent": 0.2605991,
+                "total": 482.9761
+              },
+              {
+                "percent": 0.09276624,
+                "total": 494.5719
+              },
+              {
+                "percent": 0,
+                "total": 496
+              }
+            ],
+            "durableLoss": "低",
+            "moveSpeed": {
+              "batteryColor": "red",
+              "batteryValue": 2,
+              "percent": -5
+            },
+            "repairEfficiency": "低",
+            "repairPricePerDurability": 959,
+            "protectLevel": 6,
+            "aimSpeed": {
+              "batteryColor": "red",
+              "batteryValue": 3,
+              "percent": -6
+            },
+            "protectArea": "胸部,腹部,肩部",
+            "baseRepairPrice": 959
+          },
+          "marketPrice": 759317,
+          "displayValue": 758875,
+          "mp1": 1,
+          "mp2": 0.5,
+          "safebox": null,
+          "audioId": 3,
+          "auctionable": false
+        }
+      ]
+    },
+    "initialize_sandbox": {
+      "keys": [
+        "player",
+        "lootSources",
+        "activeLootIndex",
+        "modeId",
+        "collectedReward",
+        "safeBoxAutoThreshold",
+        "lootSearchPaused"
+      ],
+      "brief": "{\"player\":{\"gearSlots\":{\"armor\":{\"type\":\"armor\",\"item\":null,\"acceptedSecondClasses\":[\"armor\"]},\"helmet\":{\"type\":\"helmet\",\"item\":null,\"acceptedSecondClasses\":[\"helmet\"]},\"safeBox\":{\"type\":\"safeBox\",\"item\":null,\"acceptedSecondClasses\":[\"safebox\"]},\"secondaryWeapon\":{\"type\":\"secondaryWeapon\",\"item\":null,\"acceptedSecondClasses\":[\"gunPistol\"]},\"bag\":{\"type\":\"bag\",\"item\":null,\"acceptedSecondClasses\":[\"bag\"]},\"primaryWeapon1\":{\"type\":\"primaryWeapon1\",\"item\":null,\"acceptedSecondClasses\":[\"gunRifle\",\"gun"
+    }
+  }
+}

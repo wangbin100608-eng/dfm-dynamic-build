@@ -1,0 +1,592 @@
+[
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$initProcessor$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.ContainerDao_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$initProcessor$2"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.domain.ScanViewModel$RecognitionStats"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.DeltaDatabase_Impl$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-27$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.domain.ScanProcessor$connection$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.PriceDao_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.vision.IconMatcher"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.SessionDao_Impl$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.domain.CoreBridge$Tracker$Config"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.SessionDao_Impl$2"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-16$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.SessionDao_Impl$5"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.ContainerDao"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-8$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-20$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$onCreate$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1$invoke$$inlined$items$default$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.FrameDao_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-29$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1$invoke$$inlined$items$default$3"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1$1$1$1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1$invoke$$inlined$items$default$4"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.InstanceDao_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-18$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-22$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.vision.IconMatcher$ItemFeature"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-11$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-3$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$1$1$1$2"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$1$1$1$3"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.domain.ScanProcessor"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$1$1$1$4"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-24$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-13$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$onCreate$1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-5$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.OptimizationDao_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-26$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$onCreate$1$1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.DeltaDatabase_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-15$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-7$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$NavItem"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.domain.ScanProcessor$Companion"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.SessionDao"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.domain.CoreBridge$Tracker"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-28$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.SessionDao_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.DatabaseProvider"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$2"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-17$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$3"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$4"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$5"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$6"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$7"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-9$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$special$$inlined$viewModels$default$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-21$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$8"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$special$$inlined$viewModels$default$2"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.AppNavKt$AppNav$2$1$9"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$special$$inlined$viewModels$default$3"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.OptimizationDao"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-10$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1$1$1$2$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.EventDao_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.PriceDao"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-2$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.ItemDao_Impl"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.vision.IconScanEngine"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-19$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-23$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1$2$1$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ScreensKt$HomeScreen$1$2$2"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.InstanceDao"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.vision.IconMatcher$Companion"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.FrameDao"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.DeltaDatabase"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-12$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.EventDao"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.domain.ScanViewModel"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-4$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$$ExternalSyntheticLambda0"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.MainActivity$$ExternalSyntheticLambda1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.DeltaDatabase$Companion"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.data.ItemDao"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.vision.GridOcr$GridInfo"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-25$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-14$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "class",
+    "name": "com.deltainventory.app.ui.ComposableSingletons$ScreensKt$lambda-6$1"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "classes_done"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.MainActivity",
+    "method": "onCreate",
+    "ov": 0,
+    "sig": "function onCreate(android.os.Bundle): void"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.MainActivity",
+    "method": "startScreenCapture",
+    "ov": 0,
+    "sig": "function startScreenCapture(): void"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.MainActivity",
+    "method": "initProcessor",
+    "ov": 0,
+    "sig": "function initProcessor(): void"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.vision.IconMatcher",
+    "method": "match",
+    "ov": 0,
+    "sig": "function match(android.graphics.Bitmap, float): com.deltainventory.app.vision.IconMatcher$Match"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.vision.IconScanEngine",
+    "method": "scan",
+    "ov": 0,
+    "sig": "function scan(android.graphics.Bitmap, int, int, [F, float, kotlin.coroutines.Continuation): java.lang.Object"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.capture.CaptureService",
+    "method": "onCreate",
+    "ov": 0,
+    "sig": "function onCreate(): void"
+  },
+  {
+    "tag": "DYNDEC",
+    "type": "hooked",
+    "cls": "com.deltainventory.app.capture.CaptureService",
+    "method": "onStartCommand",
+    "ov": 0,
+    "sig": "function onStartCommand(android.content.Intent, int, int): int"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "tag": "NAT",
+    "type": "err",
+    "msg": "Error: java.lang.UnsatisfiedLinkError: No implementation found for java.lang.String com.deltainventory.app.domain.CoreBridge.nativeVersion() (tried Java_com_deltainventory_app_domain_CoreBridge_nativeVersion and Java_com_deltainventory_app_domain_CoreBridge_nativeVersion__)"
+  },
+  {
+    "tag": "IM",
+    "type": "err",
+    "msg": "TypeError: not a function"
+  }
+]

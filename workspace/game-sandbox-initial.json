@@ -1,0 +1,218 @@
+{
+  "player": {
+    "gearSlots": {
+      "armor": {
+        "type": "armor",
+        "item": null,
+        "acceptedSecondClasses": [
+          "armor"
+        ]
+      },
+      "primaryWeapon1": {
+        "type": "primaryWeapon1",
+        "item": null,
+        "acceptedSecondClasses": [
+          "gunRifle",
+          "gunSMG",
+          "gunShotgun",
+          "gunMG",
+          "gunSniper",
+          "gunDMR",
+          "gunSpecial"
+        ]
+      },
+      "bag": {
+        "type": "bag",
+        "item": null,
+        "acceptedSecondClasses": [
+          "bag"
+        ]
+      },
+      "helmet": {
+        "type": "helmet",
+        "item": null,
+        "acceptedSecondClasses": [
+          "helmet"
+        ]
+      },
+      "primaryWeapon2": {
+        "type": "primaryWeapon2",
+        "item": null,
+        "acceptedSecondClasses": [
+          "gunRifle",
+          "gunSMG",
+          "gunShotgun",
+          "gunMG",
+          "gunSniper",
+          "gunDMR",
+          "gunSpecial"
+        ]
+      },
+      "chestRig": {
+        "type": "chestRig",
+        "item": null,
+        "acceptedSecondClasses": [
+          "chest"
+        ]
+      },
+      "safeBox": {
+        "type": "safeBox",
+        "item": null,
+        "acceptedSecondClasses": [
+          "safebox"
+        ]
+      },
+      "secondaryWeapon": {
+        "type": "secondaryWeapon",
+        "item": null,
+        "acceptedSecondClasses": [
+          "gunPistol"
+        ]
+      }
+    },
+    "chestRig": null,
+    "bag": null,
+    "safeBox": {
+      "type": "safeBox",
+      "grids": [
+        {
+          "id": "safebox_0",
+          "width": 3,
+          "height": 3,
+          "cells": [
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null
+            ]
+          ],
+          "items": []
+        }
+      ]
+    },
+    "pocket": {
+      "type": "pocket",
+      "grids": [
+        {
+          "id": "pocket_0",
+          "width": 1,
+          "height": 1,
+          "cells": [
+            [
+              null
+            ]
+          ],
+          "items": []
+        },
+        {
+          "id": "pocket_1",
+          "width": 1,
+          "height": 1,
+          "cells": [
+            [
+              null
+            ]
+          ],
+          "items": []
+        },
+        {
+          "id": "pocket_2",
+          "width": 1,
+          "height": 1,
+          "cells": [
+            [
+              null
+            ]
+          ],
+          "items": []
+        },
+        {
+          "id": "pocket_3",
+          "width": 1,
+          "height": 1,
+          "cells": [
+            [
+              null
+            ]
+          ],
+          "items": []
+        },
+        {
+          "id": "pocket_4",
+          "width": 1,
+          "height": 1,
+          "cells": [
+            [
+              null
+            ]
+          ],
+          "items": []
+        }
+      ]
+    },
+    "melee": 18100000002
+  },
+  "lootSources": [
+    {
+      "type": "ground",
+      "grid": {
+        "id": "ground_0",
+        "width": 5,
+        "height": 5,
+        "cells": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "items": []
+      }
+    }
+  ],
+  "activeLootIndex": 0,
+  "modeId": "sandbox",
+  "collectedReward": 0,
+  "safeBoxAutoThreshold": 0,
+  "lootSearchPaused": false
+}
