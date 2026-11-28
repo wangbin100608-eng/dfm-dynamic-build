@@ -198,6 +198,16 @@ python3 probe_gateway.py --config field_map.json --capture capture.json \
 
 ### 5.3 安全闸门复核
 - `probe_gateway.py` 在以下情况仍会 exit=2 拒绝发送（即使 §4 放行）：网关 host/port 为 null/占位、`cmd_id`/`seq_id` 为空、file 模式 `signature_hex` 为空。这是最后一道防线。
+- **签名帧注入（端到端审查修复）**：配置里 `frame.order` 的 `signature` 元素默认 `enabled=false`；send 模式一旦从 file/frida 拿到签名会自动启用它并打印 `[frame WARN]`，无需手动改配置。但签名字节在帧中的**位置/长度**仍是 medium 假设，必须按 §A2 的真实帧校准。
+
+### 5.4 响应落盘与价格判定（端到端审查补充）
+- `--save-raw` 把完整响应存文件（send 输出只打印前 256 字节 hex，不足以判定）：
+```bash
+python3 probe_gateway.py ... --mode send --save-raw /data/resp.bin
+python3 validate_price_response.py --raw-file /data/resp.bin
+# VERDICT: LIKELY_VALID_PRICE_RESPONSE / POSSIBLE_NEEDS_MANUAL_REVIEW / REJECTED_BY_SERVER / INVALID
+```
+- 只有判定为 `LIKELY_VALID_PRICE_RESPONSE` 且字段中含合理价格数值（或已知 objectID 交集）才算"拿到实时价格"，进入取证归档。
 - 发包前再次确认 `gateway.host` 来自抓包、不是 so 内联内网地址。
 
 ---

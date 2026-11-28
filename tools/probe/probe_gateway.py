@@ -523,6 +523,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--frida-sign-script", help="frida 签名 JS（需导出 rpc.exports.sign）")
     parser.add_argument("--signature-mode", choices=["file", "frida"], help="覆盖配置中的签名模式")
     parser.add_argument("--timeout", type=float, default=5.0, help="连接超时秒")
+    parser.add_argument("--save-raw", help="send 模式：把完整响应二进制保存到此路径（供 validate_price_response.py 判定）")
     parser.add_argument("--summary", action="store_true", help="打印消息/字段证据表后退出")
     args = parser.parse_args(argv)
 
@@ -596,6 +597,16 @@ def main(argv: Optional[List[str]] = None) -> int:
     if session_for_frame.get("signature_hex") is None:
         session_for_frame["signature_hex"] = ""
 
+    # 关键修复（端到端审查）：signature 元素默认 enabled=false，但 frida/file 模式
+    # 一旦拿到签名就必须注入帧，否则发给服务端的请求缺签名必然被拒。
+    # 仅在 send 模式且确有签名字节时自动启用，并明确打印告警供人工校准帧位置。
+    if args.mode == "send" and session.get("signature_hex"):
+        for el in frame_cfg.get("order", []):
+            if el.get("id") == "signature" and el.get("enabled") is False:
+                el["enabled"] = True
+                print("[frame WARN] signature 元素已自动启用（检测到运行时签名）；"
+                      "请用 dump_traffic.js 校准其在帧中的位置/长度")
+
     frame = build_frame(body, frame_cfg, session_for_frame, cfg)
     print(f"[frame] len={len(frame)} hex={frame.hex()[:256]}{'...' if len(frame) > 128 else ''}")
 
@@ -617,6 +628,10 @@ def main(argv: Optional[List[str]] = None) -> int:
         sock.sendall(frame)
         raw = recv_response(sock, cfg)
     print(f"[recv] {len(raw)} bytes; hex={raw.hex()[:256]}")
+    if args.save_raw and raw:
+        Path(args.save_raw).write_bytes(raw)
+        print(f"[recv] 完整响应已保存: {args.save_raw} "
+              f"(下一步: python3 validate_price_response.py --raw-file {args.save_raw})")
     if raw:
         try:
             print("[recv] decode_raw:")
