@@ -477,7 +477,14 @@ def obtain_signature(body: bytes, session: Dict[str, Any], sig_cfg: Dict[str, An
                 "未安装 frida Python 包（pip install frida）。也可改用 --signature-mode file 从抓包注入。"
             ) from exc
         target = sig_cfg.get("package_or_pid", "com.tencent.tmgp.dfm")
-        device = frida.get_usb_device() if sig_cfg.get("usb", True) else frida.get_local_device()
+        # 设备连接方式：usb=true→USB真机；usb=false+host→网络adb真机(adb connect HOST:PORT)；
+        # usb=false无host→本机frida-server。阶段1方案1明确支持网络adb，必须覆盖。
+        if sig_cfg.get("usb", True):
+            device = frida.get_usb_device()
+        elif sig_cfg.get("host"):
+            device = frida.get_device_manager().add_remote_device(sig_cfg["host"])
+        else:
+            device = frida.get_local_device()
         pid = device.attach(target)
         js = Path(script_path).read_text(encoding="utf-8")
         script = pid.create_script(js)

@@ -45,6 +45,11 @@ adb shell '/data/local/tmp/frida-server -D &'
 adb forward tcp:27042 tcp:27042
 ```
 
+> **USB vs 网络 adb 真机（关键）**：
+> - USB 直连：field_map 中 `signature.usb=true`（默认），`probe_gateway.py` 用 `frida.get_usb_device()`。
+> - 网络 adb（`adb connect HOST:PORT`）：把 `signature.usb` 改为 `false`，并设 `signature.host="127.0.0.1:27042"`（frida-server 监听地址，`adb forward` 后），`probe_gateway.py` 会用 `get_device_manager().add_remote_device(host)` 连接。**不设 host 而 usb=false 会连本机 frida-server（错误设备）**。
+> - 验证：`frida-ps -U`（USB）或 `frida-ps -H 127.0.0.1:27042`（网络）应看到 `com.tencent.tmgp.dfm`。
+
 ### A2. 准备 dump 目录并抓真实流量（确定帧格式、cmd_id、seq_id、签名、网关）
 ```bash
 adb shell 'mkdir -p /data/local/tmp/dfm_dump && chmod 777 /data/local/tmp/dfm_dump'
