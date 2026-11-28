@@ -7,7 +7,7 @@
 | `./dfm-apk/gadget-signed.apk` | 1636922723 | `8be81261d47a3c53...` | apktool b + apksigner（分支实验产物，可由原APK重做） |
 | `./dfm-apk/gadget-raw.apk` | 1636846853 | `a4ae02b771a0d76c...` | apktool b + apksigner（分支实验产物，可由原APK重做） |
 | `./dfm-apk/gadget-aligned.apk` | 1636837093 | `927d9541e92a5205...` | apktool b + apksigner（分支实验产物，可由原APK重做） |
-| `./dfm-apk/dfm-official-1.201.37119.49.apk` | 1625586573 | `1ce71a21bcd8d523...` | scripts/00_fetch_apk.sh（官网直链） |
+| `./dfm-apk/dfm-official-1.201.37119.49.apk` | 1625586573 | `1ce71a21bcd8d523...` | **已删除(2026-11-28)**；重建: `scripts/00_fetch_apk.sh`（官网直链，EAGLECFG.androidURL） |
 | `./dfm-apk/gadget-work/assets/main.obb.png` | 1391074137 | `b54216a9d6ff0d27...` | apktool b + apksigner（分支实验产物，可由原APK重做） |
 | `./dfm-apk/apktool-out/assets/main.obb.png` | 1391074137 | `b54216a9d6ff0d27...` | 从官方APK解包: assets/main.obb.png |
 | `./dfm-apk/jadx-out/resources/assets/main.obb.png` | 1391074137 | `b54216a9d6ff0d27...` | 从官方APK解包: assets/main.obb.png |
