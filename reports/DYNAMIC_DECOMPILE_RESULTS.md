@@ -159,3 +159,13 @@ pb.CSMallGetUnlockExchangeIdReq  pb.CSMallGetMysteryShopItemsRes  pb...
 | 字段集提取 | `extract_field_sets.py --func 0xc4f6800` | 该偏移在本版本（561MB so）无字段（版本差异，与旧版 355MB so 不同） |
 
 **结论**：本轮复跑确认 CPU 动态反编译工具链稳定可重复；所有结论与首次运行一致，无漂移。
+
+---
+
+## 附录 C：字段号静态推断路径穷尽证明（Round3）
+
+按目标要求减少真机依赖，尝试系统化推断 protobuf 字段号：新增 `tools/emu/infer_field_numbers.py`，对 5 个关键消息（CSMallBuyReq/Res、CSGetCurrencyReq、CSMarketBuyTReq、CSAuctionBuyTReq）在 561MB so 中做 ADRP+ADD 页级 xref 扫描。
+
+结果：**5/5 消息 xrefs=0**（消息名 XOR-0x10 偏移均精确定位，如 `CSMallBuyReq@0x1a24a2f`，但无标准 ADRP+ADD 引用）。结合阶段2 的 LDR-literal xref 同样 0 命中、descriptor blob 不存在——**字段号的纯静态/CPU 路径已穷尽**，必须通过真机 DescriptorPool 导出（find_descriptor.js）。这是诚实结论，不臆造字段号。
+
+新增脚本已验证 `py_compile` 通过；推断结果 `/tmp/infer-fields.json`（临时，未入库）。
